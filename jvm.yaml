@@ -1,7 +1,8 @@
+loggingMode: stdout-json
+
 image:
   repository: quay.io/drsylent/cubix/block6v2/homework
-  pullPolicy: Always
-  # Overrides the image tag whose default is the chart appVersion.
+  pullPolicy: IfNotPresent
   tag: "springboot4"
 
 ingress:
